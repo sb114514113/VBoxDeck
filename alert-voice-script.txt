@@ -1,0 +1,12 @@
+VBoxDeck 登录安全提示。
+一，系统检测到连续多次密码输入错误，登录功能已按安全规则临时锁定。
+二，锁定期间，请停止继续尝试，不要关闭程序。
+三，请管理员核查访问来源，网页用户等待锁定结束后再进行操作。
+四，本次异常登录记录将被主机保存。
+
+VBoxDeck Login Security Notice
+
+1. The system has detected multiple consecutive incorrect password attempts. The login function has been temporarily locked in accordance with security rules.
+2. Please stop further attempts during the lock period and do not close the program.
+3. Administrators are requested to verify the access source. Web users may retry after the lock expires.
+4. This abnormal login record will be saved on the host.
